@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WindHunter - Prognoza Wiatru</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="logo">
+                <h1>Wind<span class="highlight">Hunter</span></h1>
+            </div>
+            <nav class="spot-nav">
+                <button class="nav-btn active" data-spot="rewa">Rewa</button>
+                <button class="nav-btn" data-spot="jastarnia">Jastarnia</button>
+                <button class="nav-btn" data-spot="chalupy">Chałupy</button>
+                <button class="nav-btn" data-spot="wladyslawowo">Władysławowo</button>
+            </nav>
+        </header>
+
+        <main class="dashboard">
+            <section class="widget-container windy-widget">
+                <div class="widget-header">
+                    <h2>Wiatr (Wind)</h2>
+                    <span class="refresh-info">Podstawowy</span>
+                </div>
+                <div class="iframe-wrapper">
+                    <iframe id="windy-wind" src="" frameborder="0"></iframe>
+                </div>
+            </section>
+
+            <section class="widget-container windy-widget">
+                <div class="widget-header">
+                    <h2>Porywy (Gusts)</h2>
+                    <span class="refresh-info">Max porywy</span>
+                </div>
+                <div class="iframe-wrapper">
+                    <iframe id="windy-gust" src="" frameborder="0"></iframe>
+                </div>
+            </section>
+
+            <section class="widget-container windy-widget">
+                <div class="widget-header">
+                    <h2>Fale (Waves)</h2>
+                    <span class="refresh-info">Wysokość i kierunek</span>
+                </div>
+                <div class="iframe-wrapper">
+                    <iframe id="windy-waves" src="" frameborder="0"></iframe>
+                </div>
+            </section>
+        </main>
+
+
+
+        <section id="detail-forecast-section" class="widget-container detail-widget">
+            <div class="widget-header">
+                <h2>Szczegółowa Prognoza (Detailed Forecast)</h2>
+                <span class="refresh-info">Meteogram</span>
+            </div>
+            <div class="iframe-wrapper">
+                <iframe id="windy-detail" src="" frameborder="0"></iframe>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 WindHunter. Dane pogodowe dostarczane przez Windy.com.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
